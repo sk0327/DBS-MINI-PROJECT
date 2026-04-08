@@ -1,13 +1,10 @@
 import { Link } from 'react-router-dom';
 import packages from '../data/packages';
 
-const featured = packages.slice(0, 6);
+const featured = packages.slice(0, 8);
 
 const stats = [
-  { number: '50+', label: 'Curated Experiences' },
-  { number: '12K+', label: 'Happy Travellers' },
   { number: '28', label: 'Indian States' },
-  { number: '4.9', label: 'Average Rating' },
 ];
 
 export default function Landing() {
@@ -87,6 +84,16 @@ export default function Landing() {
                 <div className="stat-label">{s.label}</div>
               </div>
             ))}
+          </div>
+
+          {/* Meaningful Message about Indian Tourism */}
+          <div className="animate-fade-in-up delay-4" style={{ marginTop: '48px', padding: '40px', background: 'var(--bg-secondary)', borderRadius: 'var(--radius-lg)', textAlign: 'center', border: '1px solid var(--border)' }}>
+            <h3 style={{ fontFamily: 'var(--font-heading)', color: 'var(--gold)', fontSize: '1.5rem', marginBottom: '16px' }}>
+              The Soul of Incredible India
+            </h3>
+            <p style={{ color: 'var(--text-secondary)', fontSize: '1.1rem', lineHeight: '1.8', maxWidth: '800px', margin: '0 auto', fontStyle: 'italic' }}>
+              "India is not just a destination; it is a vivid tapestry of art, history, and unparalleled cultural depth. From the timeless carvings of its ancient temples to the vibrant hues of its traditional crafts, every corner of this land tells a story of civilization, spirituality, and boundless human warmth."
+            </p>
           </div>
         </div>
       </section>
@@ -171,21 +178,21 @@ export default function Landing() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '24px' }}>
             {[
               {
-                name: "Aarti Desai",
+                name: "Simonne Kulkarni",
                 location: "Mumbai",
                 pkg: "Enchanting Kashmir Valley",
                 text: "The houseboat stay on Dal Lake was nothing short of magical. Itinera's attention to detail, from the private shikara rides to the authentic Wazwan feast, made our honeymoon unforgettable.",
                 rating: 5
               },
               {
-                name: "Rohan & Priya",
+                name: "Nikhil Khurana",
                 location: "London",
                 pkg: "Royal Rajasthan Heritage",
                 text: "We wanted a royal experience and Itinera delivered beyond expectations. Staying at the Rambagh Palace and the private dinner in the Thar desert were highlights we will cherish forever.",
                 rating: 5
               },
               {
-                name: "Vikram Malhotra",
+                name: "Nirmith Sai M",
                 location: "Delhi",
                 pkg: "Kerala — God's Own Country",
                 text: "A truly rejuvenating experience. The backwaters cruise was so peaceful, and the team ensured everything ran flawlessly. Five-star service from start to finish.",

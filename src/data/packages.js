@@ -218,9 +218,9 @@ const packages = [
     price: 65000,
     rating: 4.9,
     reviews: 156,
-    image: "https://images.unsplash.com/photo-1566837945700-30057527ade0?w=800&q=80",
+    image: "/images/kashmir.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1566837945700-30057527ade0?w=800&q=80",
+      "/images/kashmir.jpg",
       "https://images.unsplash.com/photo-1587474260584-136574528ed5?w=800&q=80",
     ],
     description: "Discover paradise on earth in the Kashmir Valley. Float on the mirror-like Dal Lake in a luxury houseboat, trek through alpine meadows of Gulmarg, and experience the warm hospitality of Kashmir's rich cultural heritage.",
@@ -690,108 +690,6 @@ const packages = [
     ]
   },
   {
-    id: 8,
-    title: "Darjeeling & Sikkim Heritage",
-    subtitle: "Tea Estates & Himalayan Khangchendzonga",
-    destination: "Darjeeling",
-    region: "North East India",
-    duration: "7 Days / 6 Nights",
-    durationDays: 7,
-    price: 68000,
-    rating: 4.7,
-    reviews: 215,
-    image: "https://images.unsplash.com/photo-1544253163-fbdab23ff7ce?w=800&q=80",
-    gallery: [
-      "https://images.unsplash.com/photo-1544253163-fbdab23ff7ce?w=800&q=80",
-    ],
-    description: "Experience the old-world colonial charm of Darjeeling's tea estates and the spiritual serenity of Sikkim's ancient monasteries against the majestic backdrop of Mt. Khangchendzonga.",
-    highlights: [
-      "Stay in a heritage British-era tea estate",
-      "Sunrise over Mt. Khangchendzonga at Tiger Hill",
-      "Ride the UNESCO Darjeeling Himalayan Railway",
-      "Visit Rumtek Monastery in Gangtok",
-      "Tea tasting experience with a master blender",
-      "Scenic drive through the Teesta River valley"
-    ],
-    itinerary: [
-      {
-        day: 1,
-        title: "Arrival in Bagdogra & Transfer to Darjeeling",
-        description: "Arrive at Bagdogra Airport. Scenic mountain drive to Darjeeling. Check-in to your colonial heritage tea estate resort.",
-        accommodation: "Glenburn Tea Estate, Darjeeling",
-        transport: "Private SUV",
-        meals: "Dinner"
-      },
-      {
-        day: 2,
-        title: "Darjeeling — Sunrise & Heritage",
-        description: "Early morning trip to Tiger Hill for sunrise over the Himalayas. Later, ride the iconic Toy Train and visit the Himalayan Mountaineering Institute.",
-        accommodation: "Glenburn Tea Estate, Darjeeling",
-        transport: "Private SUV & Toy Train",
-        meals: "Breakfast, Lunch"
-      },
-      {
-        day: 3,
-        title: "The Tea Experience",
-        description: "Full day dedicated to the art of tea. Walk through the lush estates, see the plucking process, and enjoy an exclusive tasting session with a tea master.",
-        accommodation: "Glenburn Tea Estate, Darjeeling",
-        transport: "Walking / Private vehicle",
-        meals: "Breakfast, Lunch, Dinner"
-      },
-      {
-        day: 4,
-        title: "Darjeeling to Gangtok",
-        description: "Drive to Gangtok via the lush Teesta Valley. Afternoon visit to the Enchey Monastery and the local handicraft center.",
-        accommodation: "Mayfair Spa Resort, Gangtok",
-        transport: "Private SUV (4 hrs)",
-        meals: "Breakfast, Dinner"
-      },
-      {
-        day: 5,
-        title: "Gangtok — Monasteries & Culture",
-        description: "Visit the magnificent Rumtek Monastery. Afternoon drive to the breathtaking Tsomgo Lake situated at 12,400 ft.",
-        accommodation: "Mayfair Spa Resort, Gangtok",
-        transport: "Private SUV",
-        meals: "Breakfast, Lunch"
-      },
-      {
-        day: 6,
-        title: "Gangtok at Leisure",
-        description: "A relaxed day to explore MG Marg, indulge in a luxury spa treatment at the resort, and enjoy a traditional Sikkimese farewell dinner.",
-        accommodation: "Mayfair Spa Resort, Gangtok",
-        transport: "Private vehicle",
-        meals: "Breakfast, Farewell Dinner"
-      },
-      {
-        day: 7,
-        title: "Departure",
-        description: "Morning drive down to Bagdogra airport for your flight home.",
-        accommodation: "—",
-        transport: "Private SUV",
-        meals: "Breakfast"
-      }
-    ],
-    accommodation: "Heritage Estates & Luxury Resorts",
-    transport: "Private Premium SUV",
-    meals: "Breakfast + Select Meals",
-    groupSize: "2–8 Travellers",
-    difficulty: "Moderate",
-    bestSeason: "March – May & September – December",
-    included: [
-      "Heritage Tea Estate accommodation",
-      "Private premium SUV transport",
-      "Darjeeling Toy Train tickets",
-      "Tea tasting experience",
-      "All permits for Sikkim and Tsomgo Lake"
-    ],
-    excluded: [
-      "Flights to Bagdogra",
-      "Travel Insurance",
-      "Personal expenses",
-      "Spa treatments"
-    ]
-  },
-  {
     id: 9,
     title: "Mysore & Hampi Ruins",
     subtitle: "Palaces & Ancient Empires",
@@ -896,7 +794,6 @@ export const destinations = [
   "Goa",
   "Ladakh",
   "Andaman Islands",
-  "Darjeeling",
   "Mysore–Hampi"
 ];
 

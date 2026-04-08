@@ -13,6 +13,7 @@ export default function Booking() {
     lastName: '',
     email: '',
     phone: '',
+    primaryKey: '',
     travelers: 2,
     travelDate: '',
     specialRequests: '',
@@ -144,7 +145,7 @@ export default function Booking() {
                 <input
                   type="text" id="firstName" name="firstName" className="form-input"
                   placeholder="Enter first name" value={form.firstName}
-                  onChange={handleChange} required
+                  onChange={handleChange} required pattern="[A-Za-z]+" title="First name can only contain letters"
                 />
               </div>
               <div className="form-group">
@@ -152,7 +153,7 @@ export default function Booking() {
                 <input
                   type="text" id="lastName" name="lastName" className="form-input"
                   placeholder="Enter last name" value={form.lastName}
-                  onChange={handleChange} required
+                  onChange={handleChange} required pattern="[A-Za-z]+" title="Last name can only contain letters"
                 />
               </div>
             </div>
@@ -171,9 +172,18 @@ export default function Booking() {
                 <input
                   type="tel" id="phone" name="phone" className="form-input"
                   placeholder="+91 98765 43210" value={form.phone}
-                  onChange={handleChange} required
+                  onChange={handleChange} required pattern="\d+" title="Phone number must contain only digits"
                 />
               </div>
+            </div>
+
+            <div className="form-group" style={{ marginBottom: '16px' }}>
+              <label className="form-label" htmlFor="primaryKey">ID Proof Number (Primary Key)</label>
+              <input
+                type="text" id="primaryKey" name="primaryKey" className="form-input"
+                placeholder="Aadhar / Passport Number" value={form.primaryKey}
+                onChange={handleChange} required
+              />
             </div>
 
             <div className="form-row">
